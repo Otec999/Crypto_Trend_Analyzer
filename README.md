@@ -1,4 +1,4 @@
-[English](README_EN.md) | **Русский** | [Azərbaycan dili](README_AZ.md)
+[English](README_EN.md) · **Русский** · [Azərbaycan](README_AZ.md)
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3.10%2B-blue" alt="Python">
